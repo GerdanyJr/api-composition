@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: orders
+
+  datasource:
+    url: "jdbc:h2:file:~/customer;AUTO_SERVER=true"
+    driver-class-name: "org.h2.Driver"
+    username: sa
+    password: ''
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+  h2:
+    console:
+      enabled: true
+
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      default-zone: http://localhost:8762/eureka
+
+server:
+  port: 8081
+
